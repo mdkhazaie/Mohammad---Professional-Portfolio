@@ -893,3 +893,120 @@
     }
 
 }
+
+/* =========================================
+   EXPERIENCE PAGE RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .experience-hero-container {
+        gap: 40px;
+    }
+
+    .experience-overview-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .experience-skills-card {
+        gap: 30px;
+        padding: 30px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .experience-hero {
+        padding: 110px 0 70px;
+    }
+
+    .experience-hero-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .experience-hero-content {
+        text-align: center;
+    }
+
+    .experience-hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .experience-hero-actions {
+        justify-content: center;
+    }
+
+    .experience-hero-visual {
+        min-height: 290px;
+    }
+
+    .experience-overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-overview-card p {
+        min-height: auto;
+    }
+
+    .technical-activities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-skills-card {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .experience-hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .experience-hero-actions {
+        flex-direction: column;
+    }
+
+    .experience-hero-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .experience-visual-card {
+        max-width: 290px;
+    }
+
+    .experience-timeline {
+        padding-left: 27px;
+    }
+
+    .experience-timeline-marker {
+        left: -27px;
+    }
+
+    .experience-timeline-content {
+        padding: 22px;
+    }
+
+    .experience-timeline-content h3 {
+        font-size: 1.1rem;
+    }
+
+    .technical-activity-card {
+        padding: 22px;
+    }
+
+    .experience-skills-card {
+        padding: 25px;
+    }
+
+    .experience-cta-card {
+        padding: 40px 20px;
+    }
+
+}
