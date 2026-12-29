@@ -27,30 +27,69 @@
 
     <!-- Header -->
     <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
 
-        <nav class="navbar container" aria-label="Main navigation">
+        <a href="index.html" class="logo" aria-label="Mohammad Home">
+            M<span>.</span>
+        </a>
 
-            <a href="index.html" class="logo">
-                M<span>.</span>
-            </a>
+        <ul class="nav-links">
+            <li>
+                <a href="index.html" data-i18n="nav.home" class="active">Home</a>
+            </li>
+            <li>
+                <a href="about.html" data-i18n="nav.about">About</a>
+            </li>
+            <li>
+                <a href="skills.html" data-i18n="nav.skills">Skills</a>
+            </li>
+            <li>
+                <a href="projects.html" data-i18n="nav.projects">Projects</a>
+            </li>
+            <li>
+                <a href="education.html" data-i18n="nav.education">Education</a>
+            </li>
+            <li>
+                <a href="experience.html" data-i18n="nav.experience">Experience</a>
+            </li>
+            <li>
+                <a href="certificates.html" data-i18n="nav.certificates">Certificates</a>
+            </li>
+            <li>
+                <a href="contact.html" data-i18n="nav.contact">Contact</a>
+            </li>
+        </ul>
 
-            <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="education.html">Education</a></li>
-                <li><a href="experience.html">Experience</a></li>
-                <li><a href="certificates.html">Certificates</a></li>
-            </ul>
+        <div class="navbar-actions">
 
-            <a href="contact.html" class="nav-button">
+            <details class="language-menu">
+                <summary class="language-trigger">
+                    <span class="language-globe">◎</span>
+                    <span class="current-language">EN</span>
+                    <span class="language-arrow">⌄</span>
+                </summary>
+
+                <div class="language-options">
+                    <button type="button" data-language="en">
+                        <span>English</span>
+                        <span class="language-code">EN</span>
+                    </button>
+
+                    <button type="button" data-language="fa">
+                        <span>فارسی</span>
+                        <span class="language-code">FA</span>
+                    </button>
+                </div>
+            </details>
+
+            <a href="contact.html" class="nav-button" data-i18n="nav.letsTalk">
                 Let's Talk
             </a>
 
-        </nav>
+        </div>
 
-    </header>
+    </nav>
+</header>
 
 
     <main>
@@ -892,6 +931,9 @@
         </div>
 
     </footer>
+
+    <script src="assets/js/language.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
 
 </body>
 </html>

@@ -1136,3 +1136,38 @@
     }
 
 }
+
+/* ========================================
+   RESPONSIVE LANGUAGE MENU
+======================================== */
+
+@media (max-width: 800px) {
+    .navbar-actions {
+        margin-left: auto;
+        gap: 10px;
+    }
+
+    .nav-button {
+        margin-left: 0;
+    }
+
+    .language-options {
+        right: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar-actions {
+        gap: 8px;
+    }
+
+    .language-trigger {
+        min-height: 37px;
+        padding: 0 9px;
+    }
+
+    .nav-button {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+}
