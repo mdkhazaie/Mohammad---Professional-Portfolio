@@ -46,8 +46,10 @@ window.PORTFOLIO_TRANSLATIONS.en = {
     
     home: {
 
+        metaDescription: "Welcome to Mohammad's personal portfolio. Explore my background, skills, projects, and interests in electrical engineering, software development, and technology.",
+
         hero: {
-            eyebrow: "DEVELOPER · ENGINEERING STUDENT · TECHNOLOGY ENTHUSIAST",
+            eyebrow: " Welcome to My World ",
             greeting: "Hi, I'm",
             headline: "I build things for the digital world.",
             description: "I'm an engineering student with a strong interest in software development, computer technology and building practical digital solutions.",
