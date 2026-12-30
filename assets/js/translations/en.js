@@ -274,7 +274,7 @@ skillsPage: {
 
     hero: {
         eyebrow: "MY TECHNICAL TOOLKIT",
-        titleFirst: "Skills &",
+        titleFirst: "Skills & ",
         titleSecond: "Expertise.",
         description: "A growing collection of technical knowledge, practical abilities, and engineering foundations that I am developing through study and practice.",
         button: "Explore My Skills"
